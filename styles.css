@@ -529,9 +529,23 @@ button {
 .section-landing {
   min-height: calc(100vh - var(--header-height) - 2rem);
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
-  gap: clamp(1.5rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 1.04fr) minmax(340px, 0.96fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
   align-items: center;
+  padding-bottom: clamp(7rem, 12vw, 9rem);
+}
+
+.landing-backword {
+  position: absolute;
+  top: 10%;
+  left: 4%;
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(6rem, 18vw, 16rem);
+  line-height: 0.9;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.04);
+  pointer-events: none;
 }
 
 .landing-greeting {
@@ -541,10 +555,37 @@ button {
   letter-spacing: 0.02em;
 }
 
+.landing-name-wrap {
+  position: relative;
+  display: inline-block;
+  margin-top: 0.2rem;
+  padding-bottom: 2.6rem;
+}
+
 .landing-name {
   margin-top: 0.35rem;
-  font-size: clamp(5rem, 14vw, 10rem);
-  line-height: 0.92;
+  font-family: "Ma Shan Zheng", cursive;
+  font-size: clamp(5.2rem, 13vw, 9.4rem);
+  line-height: 0.88;
+  letter-spacing: 0.02em;
+  text-shadow:
+    0 0 1px rgba(255, 255, 255, 0.18),
+    0 12px 28px rgba(0, 0, 0, 0.16);
+}
+
+.landing-signature-cn {
+  position: absolute;
+  right: -1rem;
+  bottom: 0.6rem;
+  margin: 0;
+  font-family: "Ma Shan Zheng", cursive;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  color: rgba(255, 255, 255, 0.36);
+  transform: rotate(-4deg);
+}
+
+.landing-signature-en-mobile {
+  display: none;
 }
 
 .landing-summary {
@@ -582,27 +623,77 @@ button {
 
 .landing-art {
   position: relative;
-  min-height: 460px;
+  min-height: 520px;
   display: grid;
   place-items: center;
   color: rgba(25, 77, 99, 0.56);
 }
 
+.landing-portrait-chip {
+  position: absolute;
+  top: 10%;
+  right: 14%;
+  width: 138px;
+  height: 174px;
+  padding: 0.55rem;
+  border-radius: 999px 999px 24px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.landing-portrait-chip img {
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.landing-quote-card {
+  position: absolute;
+  left: 2%;
+  top: 16%;
+  max-width: 230px;
+  padding: 1rem 1.1rem;
+  border-radius: 22px 22px 22px 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.14);
+}
+
+.landing-quote-card span {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.54);
+}
+
+.landing-quote-card strong {
+  display: block;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.88);
+}
+
 .landing-signature {
   position: absolute;
-  top: 12%;
-  right: 8%;
+  top: 40%;
+  right: 4%;
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(2.2rem, 4vw, 3.8rem);
-  font-style: italic;
+  font-family: "Allura", cursive;
+  font-size: clamp(3.6rem, 7vw, 6rem);
+  line-height: 1;
   color: var(--section-muted);
+  transform: rotate(-3deg);
 }
 
 .landing-note {
   position: absolute;
-  bottom: 12%;
-  left: 2%;
+  bottom: 10%;
+  left: 4%;
   max-width: 15rem;
   margin: 0;
   font-size: 0.9rem;
@@ -613,6 +704,7 @@ button {
 .landing-stroke {
   width: min(100%, 620px);
   color: color-mix(in srgb, var(--section-text) 48%, var(--accent) 52%);
+  transform: translateY(2.2rem) scale(1.05);
 }
 
 .landing-orbit {
@@ -622,21 +714,51 @@ button {
 }
 
 .orbit-one {
-  inset: 10% 12% 12% 8%;
+  inset: 6% 10% 10% 6%;
 }
 
 .orbit-two {
-  inset: 22% 22% 22% 22%;
+  inset: 20% 18% 18% 18%;
 }
 
 .orbit-three {
   width: 12px;
   height: 12px;
-  top: 14%;
-  left: 16%;
+  top: 31%;
+  left: 17%;
   background: rgba(157, 97, 56, 0.78);
   border: 0;
   box-shadow: 0 0 0 12px rgba(157, 97, 56, 0.08);
+}
+
+.landing-footnotes {
+  position: absolute;
+  left: clamp(1.2rem, 4vw, 4rem);
+  right: clamp(1.2rem, 4vw, 4rem);
+  bottom: 2.2rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.footnote-item {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.footnote-item span {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.46);
+}
+
+.footnote-item strong {
+  font-weight: 600;
+  line-height: 1.6;
 }
 
 .section-hero {
@@ -1602,6 +1724,10 @@ button {
     min-height: 380px;
   }
 
+  .landing-footnotes {
+    grid-template-columns: 1fr;
+  }
+
   .hero-reel {
     right: 1rem;
   }
@@ -1677,19 +1803,66 @@ button {
     font-size: clamp(4rem, 24vw, 6rem);
   }
 
+  .landing-name-wrap {
+    padding-bottom: 1.6rem;
+  }
+
+  .landing-signature-cn {
+    right: 0;
+    bottom: 0;
+    font-size: 1.8rem;
+  }
+
   .landing-art {
-    min-height: 260px;
+    min-height: 360px;
   }
 
   .landing-signature {
-    top: 0.3rem;
-    right: 0.2rem;
+    top: auto;
+    right: 0.5rem;
+    bottom: 4.2rem;
+    font-size: 3.1rem;
+  }
+
+  .landing-signature-en-mobile {
+    display: block;
+    margin: 0.2rem 0 0;
+    font-family: "Allura", cursive;
+    font-size: 1.8rem;
+    color: rgba(255, 255, 255, 0.46);
+  }
+
+  .landing-portrait-chip {
+    width: 96px;
+    height: 120px;
+    top: 1.2rem;
+    right: 0.4rem;
+  }
+
+  .landing-quote-card {
+    left: 0;
+    top: auto;
+    bottom: 6.4rem;
+    max-width: 170px;
+    padding: 0.8rem 0.85rem;
   }
 
   .landing-note {
     position: static;
     margin-top: 1rem;
     max-width: 100%;
+  }
+
+  .landing-backword {
+    top: 18%;
+    left: 0;
+    font-size: 5.5rem;
+  }
+
+  .landing-footnotes {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1.1rem;
   }
 
   .hero-title {
