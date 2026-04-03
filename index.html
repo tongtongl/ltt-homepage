@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>李通通 | Personal Homepage</title>
+    <meta
+      name="description"
+      content="李通通的个人主页，聚焦电商运营、增长、内容与工作之外的热爱。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-scene="home">
+    <div class="loading-screen" id="loading-screen" aria-hidden="true">
+      <div class="loading-mark">
+        <span class="loading-eyebrow">Li Tongtong</span>
+        <strong>Loading the story</strong>
+      </div>
+      <div class="loading-bar"><span id="loading-bar-fill"></span></div>
+    </div>
+
+    <div class="scene-layer" aria-hidden="true">
+      <div class="scene-slide is-active" data-scene="home">
+        <img src="./public/assets/hero-portrait.png" alt="" />
+      </div>
+      <div class="scene-slide" data-scene="about">
+        <img src="./public/assets/portrait-camera.jpg" alt="" />
+      </div>
+      <div class="scene-slide" data-scene="experience">
+        <img src="./public/assets/portrait-formal.png" alt="" />
+      </div>
+      <div class="scene-slide" data-scene="interests">
+        <img src="./public/assets/football-action-2.jpg" alt="" />
+      </div>
+      <div class="scene-slide" data-scene="contact">
+        <img src="./public/assets/outdoor-mountain.jpg" alt="" />
+      </div>
+      <div class="scene-noise"></div>
+    </div>
+
+    <div class="page-shell">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <div class="ambient ambient-grid"></div>
+
+      <div class="scroll-progress" aria-hidden="true">
+        <span id="scroll-progress-bar"></span>
+      </div>
+
+      <header class="site-header">
+        <a href="#home" class="brand magnetic">LTT</a>
+        <nav class="site-nav">
+          <a href="#about" class="magnetic">About</a>
+          <a href="#experience" class="magnetic">Experience</a>
+          <a href="#interests" class="magnetic">Interests</a>
+          <a href="#contact" class="magnetic">Contact</a>
+        </nav>
+      </header>
+
+      <div class="media-dock">
+        <button class="dock-button magnetic" type="button" id="motion-toggle">
+          Motion On
+        </button>
+        <button class="dock-button magnetic" type="button" id="sound-toggle">
+          Ambient Off
+        </button>
+      </div>
+
+      <main>
+        <section id="home" class="section section-landing section-shell theme-midnight" data-scene="home">
+          <div class="landing-copy">
+            <p class="eyebrow reveal">Hello there</p>
+            <p class="landing-greeting reveal reveal-delay-1">很高兴你来到这里。</p>
+            <h1 class="landing-name reveal reveal-delay-2">李通通</h1>
+            <p class="landing-summary reveal reveal-delay-3">
+              互联网电商运营经理。把增长、内容和判断力，慢慢做成长期作品。
+            </p>
+
+            <div class="landing-meta reveal reveal-delay-4">
+              <span>Growth</span>
+              <span>Clarity</span>
+              <span>Personal Taste</span>
+            </div>
+
+            <div class="landing-actions reveal reveal-delay-5">
+              <a href="#intro-story" class="button button-solid magnetic">开始浏览</a>
+              <a href="#contact" class="button button-ghost magnetic">联系我</a>
+            </div>
+          </div>
+
+          <div class="landing-art reveal reveal-delay-3" aria-hidden="true">
+            <div class="landing-orbit orbit-one"></div>
+            <div class="landing-orbit orbit-two"></div>
+            <div class="landing-orbit orbit-three"></div>
+            <p class="landing-signature">Li Tongtong</p>
+            <svg
+              class="landing-stroke"
+              viewBox="0 0 640 360"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M31 267C121 239 133 118 227 105C303 95 297 198 381 198C463 198 486 98 609 67"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M91 326C187 320 203 218 284 218C365 218 380 301 459 301C518 301 567 263 612 231"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                opacity="0.45"
+              />
+            </svg>
+            <p class="landing-note">A personal space for work, rhythm and everything in between.</p>
+          </div>
+        </section>
+
+        <!-- Hero -->
+        <section id="intro-story" class="section section-hero section-shell theme-stone" data-scene="home">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">李通通 · Li Tongtong</p>
+            <h2 class="hero-title reveal reveal-delay-1">互联网电商运营经理</h2>
+            <p class="hero-slogan reveal reveal-delay-2">
+              Growth with clarity. Work with taste.
+            </p>
+            <p class="hero-summary reveal reveal-delay-3">
+              有结果意识，也有个人风格。在增长、内容与用户之间，持续把想法做成结果。
+            </p>
+
+            <div class="hero-actions reveal reveal-delay-4">
+              <a href="#experience" class="button button-solid magnetic">查看经历</a>
+              <a href="#about" class="button button-ghost magnetic">关于我</a>
+            </div>
+
+            <div class="hero-signals reveal reveal-delay-5">
+              <div class="signal-card">
+                <span class="signal-label">Current Focus</span>
+                <strong>电商增长 · 内容运营 · 用户体验</strong>
+              </div>
+              <div class="signal-card">
+                <span class="signal-label">Outside Work</span>
+                <strong>足球 · 跑步 · 户外 · 游戏</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stage reveal reveal-delay-2" id="hero-stage">
+            <div class="portrait-frame">
+              <img
+                src="./public/assets/hero-portrait.png"
+                alt="李通通职业形象照"
+                class="hero-portrait"
+              />
+            </div>
+            <div class="floating-badge badge-top">
+              <span>Professional</span>
+              <strong>Clarity + Taste</strong>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span>Mindset</span>
+              <strong>Result-driven, but never flat.</strong>
+            </div>
+            <div class="hero-reel">
+              <figure class="reel-card"><img src="./public/assets/football-action-1.jpg" alt="" /></figure>
+              <figure class="reel-card"><img src="./public/assets/outdoor-camp.jpg" alt="" /></figure>
+              <figure class="reel-card"><img src="./public/assets/gaming.jpg" alt="" /></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-band reveal theme-cobalt" data-scene="about">
+          <div class="band-panel">
+            <p class="eyebrow">Mindset</p>
+            <h2>有结果意识，也有个人风格。</h2>
+            <div class="keyword-marquee">
+              <div class="keyword-track">
+                <span>Growth</span>
+                <span>Strategy</span>
+                <span>Clarity</span>
+                <span>Execution</span>
+                <span>Taste</span>
+                <span>Teamwork</span>
+                <span>Long-termism</span>
+                <span>Growth</span>
+                <span>Strategy</span>
+                <span>Clarity</span>
+                <span>Execution</span>
+                <span>Taste</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section section-about section-shell theme-forest" data-scene="about">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>不只是在做运营</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-story reveal reveal-delay-1">
+              <p>
+                我是李通通，一名互联网电商运营经理。我喜欢做两类事情：一类是和增长有关，把复杂问题拆开，把策略落实到结果；另一类是和热爱有关，在工作之外保留真实的兴趣、节奏和表达。
+              </p>
+              <p>
+                对我来说，运营不只是执行，更是一种判断力。如何理解用户，如何协同资源，如何把内容、效率与结果连起来，这些都是我持续在做、也愿意长期做深的事。
+              </p>
+              <p>
+                我希望这个主页不只是展示履历，而是留下一个更完整、更有温度的自己。
+              </p>
+            </div>
+
+            <div class="about-gallery">
+              <figure class="about-card card-large shape-portrait reveal reveal-delay-2">
+                <img src="./public/assets/portrait-formal.png" alt="李通通正式形象照" loading="lazy" />
+              </figure>
+              <figure class="about-card card-small shape-tilt reveal reveal-delay-3">
+                <img src="./public/assets/portrait-camera.jpg" alt="李通通旅行照片" loading="lazy" />
+              </figure>
+              <figure class="about-card card-small shape-oval reveal reveal-delay-4">
+                <img src="./public/assets/portrait-hoodie.jpg" alt="李通通日常照片" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section section-experience section-shell theme-charcoal" data-scene="experience">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected Experience</p>
+            <h2>做过的事，和做成的结果</h2>
+          </div>
+
+          <div class="experience-grid">
+            <article class="experience-card editorial-wave reveal reveal-delay-1">
+              <span class="experience-index">01</span>
+              <div class="experience-meta">
+                <span>2025.07 - 至今</span>
+                <span>京东集团</span>
+              </div>
+              <h3>采销｜3C 数码事业群</h3>
+              <p>
+                围绕企业场景用户转化、供应链管理和营销协同持续优化业务表现，把策略、效率和结果真正落到日常经营里。
+              </p>
+              <div class="metric-row">
+                <div class="metric">
+                  <strong class="counter" data-target="5">0</strong>
+                  <span>% 询单转化提升</span>
+                </div>
+                <div class="metric">
+                  <strong class="counter" data-target="3">0</strong>
+                  <span>% GMV 环比增长</span>
+                </div>
+                <div class="metric">
+                  <strong class="counter" data-target="10">0</strong>
+                  <span>% 不健康库存下降</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="experience-card editorial-slice reveal reveal-delay-2">
+              <span class="experience-index">02</span>
+              <div class="experience-meta">
+                <span>2025.03 - 2025.06</span>
+                <span>京东集团</span>
+              </div>
+              <h3>商家运营</h3>
+              <p>
+                聚焦平台治理、商家协同与运营效率提升，通过数据分析和流程优化支持业务决策。
+              </p>
+              <div class="metric-row">
+                <div class="metric">
+                  <strong class="counter" data-target="5000">0</strong>
+                  <span>+ 商品数据监控</span>
+                </div>
+                <div class="metric">
+                  <strong class="counter" data-target="40">0</strong>
+                  <span>% 任务分配效率提升</span>
+                </div>
+                <div class="metric metric-text">
+                  <strong>2</strong>
+                  <span>个工作日内完成重点协同</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="experience-card editorial-arc reveal reveal-delay-3">
+              <span class="experience-index">03</span>
+              <div class="experience-meta">
+                <span>2024.10 - 2025.03</span>
+                <span>滴滴出行</span>
+              </div>
+              <h3>PMO｜项目管理</h3>
+              <p>
+                参与平台治理、组织能力建设与创新项目推进，擅长把复杂问题拆开、梳理并推动落地。
+              </p>
+              <div class="metric-row">
+                <div class="metric">
+                  <strong class="counter" data-target="12">0</strong>
+                  <span>份规划文档输出</span>
+                </div>
+                <div class="metric">
+                  <strong class="counter" data-target="91">0</strong>
+                  <span>% 培训认证通过率</span>
+                </div>
+                <div class="metric">
+                  <strong class="counter" data-target="30">0</strong>
+                  <span>% 新人达标周期缩短</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Interests -->
+        <section id="interests" class="section section-interests section-shell theme-grove" data-scene="interests">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Interests</p>
+            <h2>工作之外的我</h2>
+          </div>
+
+          <div class="interests-intro reveal reveal-delay-1">
+            <p>
+              足球、跑步、户外和游戏，构成了工作之外的另一部分我。它们让我保持竞争感，也让我在快节奏里保留热爱、判断和长期主义。
+            </p>
+          </div>
+
+          <div class="interest-grid">
+            <button class="interest-card sculpt-football reveal reveal-delay-2" type="button" data-gallery="football">
+              <span class="interest-index">01</span>
+              <span class="interest-tag">Football</span>
+              <img src="./public/assets/football-action-2.jpg" alt="足球比赛照片" loading="lazy" />
+              <div class="interest-overlay">
+                <h3>足球</h3>
+                <p>团队、竞争、长期投入</p>
+                <span class="interest-hint">点击展开图组</span>
+              </div>
+            </button>
+
+            <button class="interest-card sculpt-running reveal reveal-delay-3" type="button" data-gallery="running">
+              <span class="interest-index">02</span>
+              <span class="interest-tag">Running</span>
+              <img src="./public/assets/running-certificate.jpg" alt="跑步荣誉证书" loading="lazy" />
+              <div class="interest-overlay">
+                <h3>跑步</h3>
+                <p>节奏、耐心、持续进步</p>
+                <span class="interest-hint">点击展开图组</span>
+              </div>
+            </button>
+
+            <button class="interest-card sculpt-outdoor reveal reveal-delay-4" type="button" data-gallery="outdoor">
+              <span class="interest-index">03</span>
+              <span class="interest-tag">Outdoor</span>
+              <img src="./public/assets/outdoor-mountain.jpg" alt="户外照片" loading="lazy" />
+              <div class="interest-overlay">
+                <h3>户外</h3>
+                <p>自由、观察、恢复能量</p>
+                <span class="interest-hint">点击展开图组</span>
+              </div>
+            </button>
+
+            <button class="interest-card sculpt-gaming reveal reveal-delay-5" type="button" data-gallery="gaming">
+              <span class="interest-index">04</span>
+              <span class="interest-tag">Gaming</span>
+              <img src="./public/assets/gaming.jpg" alt="游戏照片" loading="lazy" />
+              <div class="interest-overlay">
+                <h3>游戏</h3>
+                <p>策略、专注、判断</p>
+                <span class="interest-hint">点击展开图组</span>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section section-contact section-shell theme-rust" data-scene="contact">
+          <div class="contact-panel reveal">
+            <div class="contact-copy">
+              <p class="eyebrow">Contact</p>
+              <h2>保持联系</h2>
+              <p>
+                如果你想聊工作、机会，或者只是想认识我，欢迎和我联系。我愿意保持开放，也愿意认真对待每一次新的连接。
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <button class="contact-chip magnetic" type="button" data-copy="15926335823@163.com">
+                <span>Email</span>
+                <strong>15926335823@163.com</strong>
+              </button>
+              <button class="contact-chip magnetic" type="button" data-copy="ltt15926335823">
+                <span>WeChat</span>
+                <strong>ltt15926335823</strong>
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <aside class="gallery-modal" id="gallery-modal" aria-hidden="true">
+      <div class="gallery-backdrop" data-close-modal></div>
+      <div class="gallery-panel">
+        <button class="gallery-close magnetic" type="button" data-close-modal>Close</button>
+        <div class="gallery-header">
+          <p class="eyebrow" id="gallery-eyebrow">Gallery</p>
+          <h3 id="gallery-title">Interests</h3>
+          <p id="gallery-description"></p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" aria-live="polite">Copied</div>
+
+    <script src="./content.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

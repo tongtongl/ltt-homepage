@@ -1,0 +1,5 @@
+*.png
+!public/assets/*.png
+*.log
+Thumbs.db
+desktop.ini
