@@ -1755,40 +1755,121 @@ button {
 }
 
 @media (max-width: 760px) {
+  :root {
+    --header-height: 108px;
+  }
+
   html {
     scroll-snap-type: y proximity;
   }
 
+  body {
+    padding-bottom: 4.8rem;
+  }
+
+  main {
+    overflow-x: clip;
+  }
+
   .site-header {
     flex-direction: column;
-    gap: 0.9rem;
+    gap: 0.65rem;
     align-items: flex-start;
+    padding: 0.78rem 0.95rem 0.85rem;
   }
 
   .site-nav {
     flex-wrap: wrap;
-    gap: 0.8rem;
+    gap: 0.4rem 0.8rem;
   }
 
   .media-dock {
     left: 0.8rem;
     right: 0.8rem;
+    bottom: max(0.8rem, env(safe-area-inset-bottom));
     justify-content: space-between;
   }
 
   .dock-button {
     flex: 1;
     text-align: center;
+    padding: 0.72rem 0.8rem;
+    font-size: 0.72rem;
   }
 
   .section {
     width: min(1240px, calc(100% - 1.1rem));
-    padding: 0.7rem 0 2rem;
+    padding: 0.55rem 0 2.2rem;
     scroll-snap-stop: normal;
+    scroll-margin-top: calc(var(--header-height) + 0.85rem);
   }
 
   .section-shell {
-    padding: 2.4rem 1rem;
+    min-height: auto;
+    padding: 3rem 1rem 3.1rem;
+  }
+
+  .section-band {
+    min-height: auto;
+    padding: 3.4rem 1rem;
+  }
+
+  .section-heading {
+    margin-bottom: 1.8rem;
+    max-width: 100%;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(2.1rem, 9vw, 3rem);
+    line-height: 1.04;
+    max-width: 100%;
+  }
+
+  .eyebrow {
+    margin-bottom: 0.85rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+  }
+
+  .section-landing {
+    min-height: calc(100svh - var(--header-height));
+    display: block;
+    padding-top: 1.8rem;
+    padding-bottom: 7.6rem;
+  }
+
+  .landing-copy {
+    position: relative;
+    z-index: 3;
+    max-width: 100%;
+    padding-right: 6rem;
+  }
+
+  .landing-summary {
+    max-width: min(100%, 15rem);
+    font-size: 0.94rem;
+    line-height: 1.75;
+  }
+
+  .landing-meta {
+    gap: 0.55rem;
+    max-width: min(100%, 15rem);
+  }
+
+  .landing-meta span {
+    font-size: 0.74rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .landing-actions {
+    gap: 0.8rem;
+    max-width: min(100%, 15rem);
+  }
+
+  .landing-actions .button {
+    min-width: 118px;
+    padding: 0.82rem 1.05rem;
+    font-size: 0.92rem;
   }
 
   .hero-signals,
@@ -1799,29 +1880,72 @@ button {
     grid-template-columns: 1fr;
   }
 
+  .section-hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-top: 3rem;
+    padding-bottom: 3.6rem;
+  }
+
+  .hero-summary {
+    font-size: 0.96rem;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    gap: 0.8rem;
+  }
+
+  .hero-actions .button {
+    min-width: 118px;
+    padding: 0.82rem 1.05rem;
+  }
+
+  .hero-signals {
+    gap: 0.7rem;
+    margin-top: 1.5rem;
+  }
+
+  .signal-card {
+    padding: 0.95rem 1rem;
+  }
+
+  .signal-card strong {
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
   .landing-name {
     font-size: clamp(4rem, 24vw, 6rem);
   }
 
   .landing-name-wrap {
-    padding-bottom: 1.6rem;
+    display: block;
+    padding-bottom: 1.4rem;
+    max-width: 100%;
+    padding-right: 3rem;
   }
 
   .landing-signature-cn {
-    right: 0;
-    bottom: 0;
-    font-size: 1.8rem;
+    right: 1rem;
+    bottom: -0.1rem;
+    font-size: 1.38rem;
   }
 
   .landing-art {
-    min-height: 360px;
+    position: absolute;
+    inset: 0;
+    min-height: 100%;
+    margin-top: 0;
+    z-index: 1;
   }
 
   .landing-signature {
     top: auto;
-    right: 0.5rem;
-    bottom: 4.2rem;
-    font-size: 3.1rem;
+    right: 0.9rem;
+    bottom: 10.6rem;
+    font-size: 2.18rem;
   }
 
   .landing-signature-en-mobile {
@@ -1833,62 +1957,124 @@ button {
   }
 
   .landing-portrait-chip {
-    width: 96px;
-    height: 120px;
-    top: 1.2rem;
-    right: 0.4rem;
+    width: 82px;
+    height: 104px;
+    top: auto;
+    bottom: 13.2rem;
+    right: -0.15rem;
   }
 
   .landing-quote-card {
-    left: 0;
+    left: 0.2rem;
     top: auto;
-    bottom: 6.4rem;
-    max-width: 170px;
+    bottom: 12.15rem;
+    max-width: 134px;
     padding: 0.8rem 0.85rem;
   }
 
+  .landing-quote-card strong {
+    line-height: 1.5;
+    font-size: 0.95rem;
+  }
+
   .landing-note {
-    position: static;
-    margin-top: 1rem;
-    max-width: 100%;
+    position: absolute;
+    left: 0.2rem;
+    right: 0.5rem;
+    bottom: 7.25rem;
+    margin: 0;
+    max-width: none;
+    font-size: 0.74rem;
+    line-height: 1.6;
   }
 
   .landing-backword {
-    top: 18%;
+    top: 16%;
     left: 0;
-    font-size: 5.5rem;
+    font-size: 4.8rem;
+    opacity: 0.5;
   }
 
   .landing-footnotes {
+    position: absolute;
     left: 1rem;
     right: 1rem;
-    bottom: 1.1rem;
+    bottom: 0.9rem;
+    margin-top: 0;
+    gap: 0.65rem;
+    grid-template-columns: 1fr;
+  }
+
+  .footnote-item {
+    padding-top: 0.7rem;
+  }
+
+  .footnote-item strong {
+    font-size: 0.88rem;
   }
 
   .hero-title {
-    max-width: 9ch;
+    max-width: 100%;
+    font-size: clamp(2.5rem, 10vw, 3.4rem);
   }
 
   .hero-stage {
     width: 100%;
+    margin-top: 0.8rem;
+    min-height: 420px;
   }
 
   .hero-reel {
     display: none;
   }
 
+  .band-panel h2 {
+    font-size: clamp(2.1rem, 9vw, 3.2rem);
+    max-width: 100%;
+  }
+
+  .keyword-track span {
+    font-size: 0.78rem;
+    padding: 0.5rem 0.75rem;
+  }
+
   .about-gallery {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+  }
+
+  .about-layout {
+    gap: 1.2rem;
+  }
+
+  .about-story {
+    padding: 1.4rem 1.2rem 1.6rem;
+  }
+
+  .about-story p {
+    font-size: 0.95rem;
+    line-height: 1.8;
   }
 
   .card-large,
   .card-small {
-    min-height: 320px;
+    min-height: 250px;
     grid-row: auto;
   }
 
+  .card-large {
+    grid-column: 1 / -1;
+    min-height: 300px;
+  }
+
   .floating-badge {
-    max-width: calc(100% - 2rem);
+    max-width: min(180px, calc(100% - 2rem));
+    padding: 0.78rem 0.82rem;
+    font-size: 0.86rem;
+  }
+
+  .floating-badge span {
+    font-size: 0.62rem;
   }
 
   .badge-top {
@@ -1902,7 +2088,12 @@ button {
   }
 
   .interest-card {
-    min-height: 360px;
+    min-height: 250px;
+  }
+
+  .interest-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
   }
 
   .interest-card,
@@ -1913,6 +2104,94 @@ button {
     transform: none;
     clip-path: none;
     border-radius: 28px;
+  }
+
+  .sculpt-football,
+  .sculpt-outdoor {
+    grid-column: 1 / -1;
+  }
+
+  .sculpt-football {
+    min-height: 300px;
+  }
+
+  .experience-grid {
+    gap: 0.85rem;
+  }
+
+  .experience-card {
+    padding: 1.25rem;
+  }
+
+  .experience-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    font-size: 0.74rem;
+  }
+
+  .experience-index {
+    top: 0.8rem;
+    right: 0.8rem;
+    font-size: 2.4rem;
+  }
+
+  .experience-card h3 {
+    font-size: 1.08rem;
+    margin-top: 0.9rem;
+  }
+
+  .experience-card p {
+    font-size: 0.94rem;
+    line-height: 1.72;
+  }
+
+  .metric-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin-top: 1rem;
+  }
+
+  .metric {
+    padding-top: 0.6rem;
+  }
+
+  .metric strong {
+    font-size: 1.2rem;
+  }
+
+  .metric span {
+    font-size: 0.72rem;
+  }
+
+  .interests-intro {
+    margin-bottom: 1.2rem;
+  }
+
+  .interests-intro p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .interest-grid {
+    gap: 0.85rem;
+  }
+
+  .interest-overlay {
+    padding: 1.05rem;
+  }
+
+  .interest-overlay h3 {
+    font-size: 1.3rem;
+  }
+
+  .interest-overlay p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .interest-index {
+    font-size: 1.85rem;
   }
 
   .section-shell,
@@ -1939,6 +2218,26 @@ button {
 
   .contact-chip {
     min-width: 100%;
+    padding: 1rem;
+  }
+
+  .section-contact {
+    padding-bottom: 3.8rem;
+  }
+
+  .contact-panel {
+    gap: 1.2rem;
+    padding: 1.35rem 1rem 1.45rem;
+  }
+
+  .contact-copy p:last-child {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .contact-chip strong {
+    font-size: 0.92rem;
+    word-break: break-all;
   }
 }
 
